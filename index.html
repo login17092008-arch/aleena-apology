@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090914">
+<title>A Letter for Aleena</title>
+<style>
+:root{--bg:#090914;--panel:#151525;--pink:#f4a9c7;--rose:#d77da5;--cream:#f8eaf0;--muted:#c7b8c5;--gold:#e7c9a1}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#29203b 0%,#111020 38%,var(--bg) 78%);color:var(--cream);font-family:Georgia,"Times New Roman",serif;min-height:100vh;overflow-x:hidden}
+#stars,.petals{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.5;animation:twinkle 3s infinite ease-in-out alternate}
+@keyframes twinkle{to{opacity:.12;transform:scale(.5)}}
+.petal{position:absolute;top:-30px;width:12px;height:18px;border-radius:100% 0 100% 0;background:linear-gradient(135deg,#ffd8e8,#bb648d);opacity:.65;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(540deg)}}
+main{position:relative;z-index:1;width:min(760px,92%);margin:auto;padding:54px 0 70px}
+.hero{text-align:center;padding:42px 14px 50px}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font:11px Arial,sans-serif}
+h1{font-size:clamp(42px,10vw,76px);font-weight:normal;line-height:1.03;margin:20px 0 14px;color:#ffeaf2;text-shadow:0 0 30px #d77da555}
+.subtitle{font-size:18px;color:var(--muted);line-height:1.7;max-width:510px;margin:0 auto}
+.flower{font-size:42px;margin:26px 0 12px;display:inline-block;filter:drop-shadow(0 0 18px #f4a9c766);animation:sway 4s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(8deg) translateY(-5px)}}
+.scroll{display:inline-block;margin-top:28px;color:var(--pink);text-decoration:none;border:1px solid #f4a9c755;padding:12px 19px;border-radius:999px;font:12px Arial,sans-serif;letter-spacing:.08em;transition:.2s}
+.scroll:hover{background:#f4a9c718}
+.card{background:linear-gradient(145deg,#1b192bdf,#11111fef);border:1px solid #f4a9c733;border-radius:24px;padding:clamp(24px,6vw,48px);box-shadow:0 22px 70px #0007;margin:22px 0;backdrop-filter:blur(8px)}
+h2{font-weight:normal;color:var(--pink);font-size:30px;margin:0 0 22px}
+.letter p{font-size:17px;line-height:1.9;color:#eadde6;margin:0 0 18px}
+.signature{color:var(--gold);font-style:italic;font-size:20px;margin-top:26px}
+.divider{text-align:center;color:#d98db0;letter-spacing:.55em;margin:30px 0;font-size:14px}
+.final{text-align:center}
+.final p{font-size:18px;line-height:1.9;color:#eadde6}
+.final .closing{font-size:clamp(25px,6vw,36px);color:#ffe7f0;line-height:1.4;margin:24px 0}
+.small{font:12px/1.7 Arial,sans-serif;color:#b8aab9}
+footer{text-align:center;color:#8f8294;font:11px Arial,sans-serif;letter-spacing:.12em;margin-top:35px}
+@media(max-width:480px){main{padding-top:25px}.hero{padding:35px 8px}.card{border-radius:19px}.letter p,.final p{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="stars" aria-hidden="true"></div><div class="petals" id="petals" aria-hidden="true"></div>
+<main>
+  <header class="hero">
+    <div class="eyebrow">A little letter beneath the same sky</div>
+    <div class="flower" aria-hidden="true">🌷</div>
+    <h1>For Aleena</h1>
+    <p class="subtitle">There are things I wish I had said better, things I wish I had understood sooner, and a sincere apology I wanted to put into words.</p>
+    <a class="scroll" href="#letter">READ MY LETTER ↓</a>
+  </header>
+
+  <section class="card letter" id="letter">
+    <div class="eyebrow">From Qasim, with sincerity</div>
+    <h2>I'm genuinely sorry.</h2>
+    <p>Dear Aleena,</p>
+    <p>I've been thinking about everything, and I want to say this properly. I'm truly sorry for the times I hurt you, made you feel bad, or made things more difficult than they needed to be. I know there are things I should take responsibility for, and I'm not going to pretend I didn't make mistakes. I did, and I genuinely regret them.</p>
+    <p>I'm sorry for the moments when I didn't understand you the way I should have, for the things I said or did that hurt you, and for the times my actions didn't show the care and consideration you deserved. I never wanted you to feel that your feelings didn't matter to me. But I understand that what I intended doesn't erase how something felt to you.</p>
+    <p>I'm not writing this to make excuses, argue about what happened, or ask you to forget how you felt. I just want to acknowledge my part honestly. I wish I had handled things with more patience, understanding, and thoughtfulness. If I could go back and approach those moments differently, I would.</p>
+    <p>You don't owe me an immediate reply, reassurance, or forgiveness because I've written this. I respect your feelings and your space. I only hope you can see that this apology is sincere, and that I'm reflecting on the things I need to do better—not just saying words because things are difficult right now.</p>
+    <p>I'm sorry, Aleena. Not just for how things turned out, but for the ways I contributed to your hurt. I hope, with time, my actions can show the understanding and respect that my words are trying to express today.</p>
+    <div class="signature">— Qasim</div>
+  </section>
+
+  <div class="divider" aria-hidden="true">✦ ✧ ✦</div>
+
+  <section class="card final">
+    <div class="flower" aria-hidden="true">🌸</div>
+    <div class="eyebrow">One last thing</div>
+    <h2>Please take care of yourself.</h2>
+    <p>I hope life is gentle with you, and I hope you find reasons to smile even on the days that feel heavy. You deserve kindness, peace, and happiness.</p>
+    <p class="closing">I'm sorry for the hurt I caused.<br>And I truly wish you well.</p>
+    <p class="small">Take all the time and space you need. You don't have to respond to this page.</p>
+    <div class="divider" aria-hidden="true">♡</div>
+    <p class="signature">With sincerity,<br>Qasim</p>
+  </section>
+  <footer>MADE WITH CARE · A LETTER FROM QASIM TO ALEENA</footer>
+</main>
+<script>
+(function(){
+ const stars=document.getElementById('stars');
+ for(let i=0;i<85;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=(Math.random()*4)+'s';s.style.animationDuration=(2+Math.random()*4)+'s';stars.appendChild(s)}
+ const petals=document.getElementById('petals');
+ for(let i=0;i<15;i++){const p=document.createElement('i');p.className='petal';p.style.left=Math.random()*100+'%';p.style.animationDelay=(-Math.random()*18)+'s';p.style.animationDuration=(13+Math.random()*13)+'s';p.style.setProperty('--drift',(Math.random()*160-80)+'px');p.style.opacity=(.25+Math.random()*.45);petals.appendChild(p)}
+})();
+</script>
+</body>
+</html>
